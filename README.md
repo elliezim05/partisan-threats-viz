@@ -9,7 +9,7 @@ Data is from the Chicago Council's annual survey of American views on foreign po
 ![Dumbell plot of the share of Democrat, Republican and Independent Respondents calling threats 'critical'](zimmermanproject1.png)
 
 # Tools
-R, ggplot2
+R, RStudio, tidyverse(ggplot2)
 
 ## How to Run
 Open the .R file in RStudio and run all chunks.
